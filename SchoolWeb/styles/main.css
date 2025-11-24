@@ -1,0 +1,22 @@
+/* Tema utama aplikasi */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+h1, h2, h3 {
+    color: #2e7d32;
+}
+
+button, .stButton>button {
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 8px;
+    padding: 8px 16px;
+    border: none;
+    transition: 0.3s;
+}
+
+button:hover, .stButton>button:hover {
+    background-color: #43a047;
+}
